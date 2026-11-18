@@ -1,11 +1,11 @@
-# LPs Stabille Advogados — BPC/LOAS e Auxílio-Acidente
+# LPs Stabile Advogados — BPC/LOAS e Auxílio-Acidente
 
 Recriação das páginas de anúncio `sepadv.com.br/loas-lc` e `sepadv.com.br/auxilio-acidente-lc` com a identidade nova (fontes, dourado e botões do site modelo 1).
 
 | Página | Arquivo | No ar |
 |---|---|---|
-| BPC/LOAS | `bpc-loas/index.html` | negocioscreators.com/stabille/lp/bpc-loas/ |
-| Auxílio-Acidente | `auxilio-acidente/index.html` | negocioscreators.com/stabille/lp/auxilio-acidente/ |
+| BPC/LOAS | `bpc-loas/index.html` | negocioscreators.com/stabile/lp/bpc-loas/ |
+| Auxílio-Acidente | `auxilio-acidente/index.html` | negocioscreators.com/stabile/lp/auxilio-acidente/ |
 
 As duas saem de `_gerar_lps.py` (fora do git). Para mudar o texto, edite o dicionário `BPC` ou `AUX` e rode `python _gerar_lps.py`. O estilo fica em `assets/css/lp.css` e o motor (quiz, UTMs, animações) em `assets/js/lp.js`.
 

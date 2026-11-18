@@ -1,5 +1,5 @@
 /* ============================================================
-   LPs Stabille — motor comum (quiz, UTMs, animações)
+   LPs Stabile — motor comum (quiz, UTMs, animações)
    Cada página define window.LP = { assunto, marcadorWA, webhook }
    ============================================================ */
 const LP = Object.assign({
