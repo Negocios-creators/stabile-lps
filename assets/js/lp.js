@@ -4,7 +4,7 @@
    ============================================================ */
 const LP = Object.assign({
   assunto: 'BPC/LOAS',
-  whatsapp: '5562981658049',
+  whatsapp: '5562981618792',
   marcadorWA: '(LC)',      /* o atendimento identifica pelo (LC) que o lead veio dos anúncios da Luana */
   webhook: ''              /* VAZIO DE PROPÓSITO: ligar ao Zap/CRM só quando a Luana pedir */
 }, window.LP || {});
